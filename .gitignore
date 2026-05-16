@@ -1,0 +1,24 @@
+# Build artifacts
+out/
+build/
+build*/
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.lfs
+
+# Temporary and test files
+*.out
+*.ref
+*.bin
+*.lzx
+*.udas
+*.pack.yz2
+*.idx
+*.idxbig
+core.*
+*.txt
+!README.md
+!CMakeLists.txt
